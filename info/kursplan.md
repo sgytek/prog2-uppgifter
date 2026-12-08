@@ -34,7 +34,7 @@ Varje övning ger två resultat: något händer i scenen, och testerna blir grö
 - **Logiken** skriver eleven i ren C#, i en egen assembly (`.asmdef` med *No Engine References*), till exempel `Damage.Apply(health, damage, armor)`. GitHub Actions kompilerar och testar den med `dotnet test`, utan Unity och utan licens, på några sekunder. Samma tester kan köras i Unitys Test Runner.
 - **Limkoden** (en `MonoBehaviour` som anropar logiken och visar resultatet i scenen) skriver vi i Del 1. Från Del 2 skriver eleven den själv.
 - **Vektorer** skrivs med `float3` från Unity.Mathematics i stället för `UnityEngine.Vector3`. Det är ren C# och går att testa utanför Unity, och det är samma typ som ECS använder. *Ska provas.*
-- **Mallen** har en färdig grundscen med spelare, kamera och arena i enkla former. Modeller från Blender kan ersätta dem efter hand.
+- **Mallen** har en färdig grundscen med spelare, kamera och arena, byggd av en byggsats med rutor på ett rutnät och ett delat material. Elevernas egna modeller från Blender kan ersätta delarna efter hand. Se [grundscen.md](grundscen.md).
 - **Del 4 (ECS)** går inte att testa utanför Unity, eftersom systemen beror på `Unity.Entities`. Där bedöms arbetet med Profiler-mätningar och redovisning, och eventuellt lokala tester i Test Runner.
 
 ## Upplägg
