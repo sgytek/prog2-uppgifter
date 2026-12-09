@@ -10,6 +10,7 @@ Läs först:
 
 - [info/kursplan.md](info/kursplan.md): upplägg, repon och övningar.
 - [info/grundscen.md](info/grundscen.md): byggsatsen av assets och reglerna för export.
+- [info/holloway.md](info/holloway.md): planen att bygga kursen på lärarens projekt Holloway, och öppna frågor mot kursplanen.
 
 ## Arbetssätt
 
